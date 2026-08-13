@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unser Kontakt — RedJet</title>
+<meta name="description" content="Kontaktieren Sie RedJet — als Kunde, Pilot oder Partner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo"><svg viewBox="0 0 640 640"><circle cx="320" cy="320" r="296" fill="none" stroke="#FFFFFF" stroke-width="10"/><path d="M 446.67,398.76 L 301.86,384.98 L 260.56,428.38 L 196.85,436.93 L 236.2,447.35 L 205.4,473.96 L 266.41,453.71 L 322.55,474.62 Z" fill="#E8382B"/><line x1="178.64" y1="438.06" x2="115.31" y2="452.68" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="173.84" y1="461.74" x2="95.89" y2="479.74" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="188.54" y1="480.93" x2="125.2" y2="495.55" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/></svg>RedJet</a>
+  <div class="nav-links">
+    <a href="index.html#kunden">Für Kunden</a>
+    <a href="index.html#piloten">Für Piloten</a>
+    <a href="index.html#flugzeug">Das Flugzeug</a>
+  </div>
+  <div class="nav-right">
+    <a href="kontakt.html" class="nav-cta">Kontakt</a>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="menu-overlay" id="menuOverlay">
+  <div class="menu-overlay-grid"></div>
+  <button class="hamburger menu-close open" id="menuCloseBtn" aria-label="Menü schließen"><span></span><span></span><span></span></button>
+  <div class="menu-overlay-inner">
+    <div class="menu-links">
+    <a href="unsere-vision.html"><span class="num">01</span>Unsere Vision</a>
+    <a href="unsere-leitlinien.html"><span class="num">02</span>Unsere Leitlinien</a>
+    <a href="services.html"><span class="num">03</span>Services</a>
+    <a href="unsere-expertise.html"><span class="num">04</span>Unsere Expertise</a>
+    <a href="kontakt.html"><span class="num">05</span>Unser Kontakt</a>
+    </div>
+  </div>
+  <div class="menu-foot">
+    <span>RedJet · Idee &amp; Strategie</span>
+    <span>Buochs, Schweiz</span>
+  </div>
+</div>
+<section class="page-hero">
+  <div class="hero-grid"></div>
+  <div class="wrap page-hero-inner">
+    <div class="crumb"><a href="index.html">RedJet</a> / Unser Kontakt</div>
+    <div class="eyebrow">Unser Kontakt</div>
+    <h1>Sprechen wir.</h1>
+    <p>Ob als Kunde, als Pilot oder als Partner — wir freuen uns auf den Austausch.</p>
+  </div>
+</section>
+
+<section class="content-sec">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <div class="item">
+        <div class="icon-sm"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h4>Adresse</h4><p>RedJet AG<br>Flugplatz Buochs<br>6374 Buochs, Schweiz</p></div>
+      </div>
+      <div class="item">
+        <div class="icon-sm"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+        <div><h4>E-Mail</h4><p>hello@redjet.ch</p></div>
+      </div>
+      <div class="item">
+        <div class="icon-sm"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg></div>
+        <div><h4>Telefon</h4><p>+41 41 000 00 00</p></div>
+      </div>
+      <div class="item">
+        <div class="icon-sm"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <div><h4>Erreichbarkeit</h4><p>Mo–Fr, 08:00–18:00 (MEZ)</p></div>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" onsubmit="return submitContact(event)">
+      <div class="field-group">
+        <label>Name</label>
+        <input type="text" placeholder="Ihr Name" required>
+      </div>
+      <div class="field-group">
+        <label>E-Mail</label>
+        <input type="email" placeholder="ihre@email.ch" required>
+      </div>
+      <div class="field-group">
+        <label>Ich bin…</label>
+        <select style="width:100%; background:var(--white); border:1px solid #D8D9DC; color:var(--charcoal); font-family:var(--body); font-size:14.5px; padding:13px 16px; border-radius:10px;">
+          <option>Kunde / Kundin</option>
+          <option>Pilot / Pilotin</option>
+          <option>Partner / Investor</option>
+          <option>Sonstiges</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label>Nachricht</label>
+        <textarea placeholder="Wie können wir helfen?"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%; justify-content:center;">Nachricht senden</button>
+    </form>
+  </div>
+</section>
+
+<section class="footer-cta" id="kontakt-cta">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="eyebrow">Frühzeitig dabei sein</div>
+      <h2>Bereit für RedJet?</h2>
+      <p>Wir bauen RedJet gerade auf. Melden Sie sich, um informiert zu bleiben — als Kunde oder als Pilot.</p>
+      <form class="waitlist" onsubmit="return joinList(event)">
+        <input type="email" placeholder="ihre@email.ch" required>
+        <button class="btn btn-primary" type="submit">Auf die Liste</button>
+      </form>
+    </div>
+    <div class="foot-bottom wrap" style="padding:0;">
+      <a href="index.html" class="foot-logo"><svg viewBox="0 0 640 640"><circle cx="320" cy="320" r="296" fill="none" stroke="#FFFFFF" stroke-width="10"/><path d="M 446.67,398.76 L 301.86,384.98 L 260.56,428.38 L 196.85,436.93 L 236.2,447.35 L 205.4,473.96 L 266.41,453.71 L 322.55,474.62 Z" fill="#E8382B"/><line x1="178.64" y1="438.06" x2="115.31" y2="452.68" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="173.84" y1="461.74" x2="95.89" y2="479.74" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="188.54" y1="480.93" x2="125.2" y2="495.55" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/></svg>RedJet</a>
+      <div class="foot-links">
+        <span>Idee &amp; Strategie</span>
+        <span>Zürich · Buochs</span>
+      </div>
+      <div class="foot-note">© 2026 RedJet — Konzept-Demo</div>
+    </div>
+  </div>
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>
