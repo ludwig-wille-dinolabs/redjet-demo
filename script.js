@@ -167,3 +167,24 @@ function submitContact(ev) {
 }
 
 document.addEventListener('DOMContentLoaded', initBookingForm);
+
+// ============================================================= ACCESS GATE
+(function () {
+  var GATE_USER = 'thomas';
+  var GATE_PASS = 'redjetaviation';
+  var form = document.getElementById('authForm');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var u = document.getElementById('authUser').value.trim().toLowerCase();
+    var p = document.getElementById('authPass').value;
+    var errorEl = document.getElementById('authError');
+    if (u === GATE_USER && p === GATE_PASS) {
+      try { sessionStorage.setItem('rj_auth', '1'); } catch (err) {}
+      document.documentElement.classList.remove('locked');
+      if (errorEl) errorEl.style.display = 'none';
+    } else if (errorEl) {
+      errorEl.style.display = 'block';
+    }
+  });
+})();

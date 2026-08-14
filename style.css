@@ -311,3 +311,25 @@ body.menu-locked{overflow:hidden;}
   .contact-grid{grid-template-columns:1fr;}
   .quote-block{padding:36px 28px;}
 }
+
+/* ============================================================= NEW: ACCESS GATE */
+html.locked body > *:not(#authGate){display:none!important;}
+#authGate{display:none;}
+html.locked #authGate{
+  display:flex; position:fixed; top:0; right:0; bottom:0; left:0; z-index:500;
+  align-items:center; justify-content:center; background:var(--dark); overflow:hidden;
+}
+.auth-grid{position:absolute; top:0; right:0; bottom:0; left:0; opacity:0.35;
+  background-image:linear-gradient(rgba(174,180,188,0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(174,180,188,0.09) 1px, transparent 1px);
+  background-size:56px 56px;}
+.auth-box{position:relative; z-index:2; width:100%; max-width:380px; padding:0 28px; text-align:center;}
+.auth-logo{display:flex; align-items:center; justify-content:center; gap:10px; font-family:var(--display); font-weight:700; font-size:20px; color:var(--white); margin-bottom:36px;}
+.auth-logo svg{width:36px; height:36px;}
+.auth-box .eyebrow{color:#FF6B5E; margin-bottom:10px;}
+.auth-box h1{color:var(--white); font-size:22px; margin-bottom:10px;}
+.auth-box p{font-family:var(--body); color:var(--silver); font-size:14px; margin-bottom:28px;}
+#authForm input{width:100%; background:var(--panel); border:1px solid #3a3d44; color:var(--white); font-family:var(--body); font-size:14.5px; padding:13px 16px; border-radius:10px; margin-bottom:12px;}
+#authForm input::placeholder{color:var(--muted);}
+#authForm button{width:100%; background:var(--red); color:#fff; border:none; font-family:var(--mono); font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; padding:14px; border-radius:10px; cursor:pointer; margin-top:6px; transition:background .2s ease;}
+#authForm button:hover{background:var(--red-dark);}
+.auth-error{display:none; color:#FF6B5E; font-family:var(--body); font-size:13px; margin-top:14px;}

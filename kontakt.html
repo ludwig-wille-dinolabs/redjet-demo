@@ -5,12 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Unser Kontakt — RedJet</title>
 <meta name="description" content="Kontaktieren Sie RedJet — als Kunde, Pilot oder Partner.">
+<script>(function(){try{if(sessionStorage.getItem('rj_auth')!=='1'){document.documentElement.className+=' locked';}}catch(e){document.documentElement.className+=' locked';}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="authGate">
+  <div class="auth-grid"></div>
+  <div class="auth-box">
+    <div class="auth-logo"><svg viewBox="0 0 640 640"><circle cx="320" cy="320" r="296" fill="none" stroke="#FFFFFF" stroke-width="10"/><path d="M 446.67,398.76 L 301.86,384.98 L 260.56,428.38 L 196.85,436.93 L 236.2,447.35 L 205.4,473.96 L 266.41,453.71 L 322.55,474.62 Z" fill="#E8382B"/><line x1="178.64" y1="438.06" x2="115.31" y2="452.68" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="173.84" y1="461.74" x2="95.89" y2="479.74" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="188.54" y1="480.93" x2="125.2" y2="495.55" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/></svg>RedJet</div>
+    <div class="eyebrow">Private Vorschau</div>
+    <h1>Diese Demo ist geschützt</h1>
+    <p>Bitte mit Benutzername und Passwort anmelden.</p>
+    <form id="authForm">
+      <input type="text" id="authUser" placeholder="Benutzername" autocomplete="username">
+      <input type="password" id="authPass" placeholder="Passwort" autocomplete="current-password">
+      <button type="submit">Zugang freischalten</button>
+      <div class="auth-error" id="authError">Benutzername oder Passwort ist falsch.</div>
+    </form>
+  </div>
+</div>
 <nav class="nav" id="nav">
   <a href="index.html" class="nav-logo"><svg viewBox="0 0 640 640"><circle cx="320" cy="320" r="296" fill="none" stroke="#FFFFFF" stroke-width="10"/><path d="M 446.67,398.76 L 301.86,384.98 L 260.56,428.38 L 196.85,436.93 L 236.2,447.35 L 205.4,473.96 L 266.41,453.71 L 322.55,474.62 Z" fill="#E8382B"/><line x1="178.64" y1="438.06" x2="115.31" y2="452.68" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="173.84" y1="461.74" x2="95.89" y2="479.74" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/><line x1="188.54" y1="480.93" x2="125.2" y2="495.55" stroke="#E8382B" stroke-width="14" stroke-linecap="round"/></svg>RedJet</a>
   <div class="nav-links">
